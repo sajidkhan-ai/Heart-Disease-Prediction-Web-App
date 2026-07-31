@@ -1,3 +1,7 @@
+
+## 🎥 Project Demo
+https://github.com/user-attachments/assets/d20c91e0-c417-478a-81e5-507fcad4ef54
+
 # ❤️ Heart Disease Prediction Web App
 
 A machine learning-powered **Heart Disease Prediction** web application built with **Streamlit**. The app allows users to enter medical information through an interactive interface and instantly predicts whether a patient is likely to have heart disease.
