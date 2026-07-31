@@ -6,7 +6,7 @@ A machine learning-powered **Heart Disease Prediction** web application built wi
 
 ## 🚀 Live Demo
 
-> *(Add your Streamlit Community Cloud link here after deployment.)*
+> https://heart-disease-prediction-web-app-wmzm5j9kfljopqrkchbopv.streamlit.app/
 
 ---
 
